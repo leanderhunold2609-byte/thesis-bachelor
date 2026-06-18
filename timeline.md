@@ -3,7 +3,7 @@
 **Author:** Leander Hunold · **Submission:** Tue 04.08.2026
 **Load:** ~150h · ~3.5h/day · 5 days/week · weekends = buffer
 
-> Key principle vs. the original ChatGPT plan: this is a *systematic* literature review, so the **systematic search runs first** (it produces the included studies), theory is written **around** the results, and the **introduction is written last**. Data extraction and quality appraisal get real time — those were the original plan's bottleneck.
+> Kernprinzip: Dies ist eine *systematische* Literaturarbeit — die **systematische Suche läuft zuerst** (sie liefert die eingeschlossenen Studien), die Theorie wird **um die Ergebnisse herum** geschrieben, und die **Einleitung wird zuletzt** verfasst. Datenextraktion und Qualitätsbewertung erhalten ausreichend Zeit — das war der Engpass im ursprünglichen Plan.
 
 ---
 
